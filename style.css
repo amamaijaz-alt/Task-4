@@ -1,0 +1,51 @@
+body {
+  background-image: url("background.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+}
+.my-box {
+  width: 1500px;
+  height: 850px;
+  background-color: white;
+  border: 2px solid white;
+  padding: 10px; /* Space inside the box, around the content */
+  margin: 20px; 
+  
+
+  position: fixed; /* Positions relative to the viewport */
+  top: 50%; /* Moves the top edge of the box to the vertical center */
+  left: 50%; /* Moves the left edge of the box to the horizontal center */
+  transform: translate(-50%, -50%); /* Shifts the box back by half its own size */
+}
+
+.inner-box{
+  width: 1450px;
+  height: 150px;
+  background-color: rgb(121, 203, 218);
+  
+  padding: 10px; /* Space inside the box, around the content */
+  margin: 20px; 
+  
+
+  position: fixed; /* Positions relative to the viewport */
+  top: 12%; /* Moves the top edge of the box to the vertical center */
+  left: 49%; /* Moves the left edge of the box to the horizontal center */
+  transform: translate(-50%, -50%); /* Shifts the box back by half its own size */
+}
+
+.small-box{
+  width: 340px;
+  height: 250px;
+  background-color: rgb(7, 151, 170);
+  
+  padding: 10px; /* Space inside the box, around the content */
+  margin: 20px; 
+  
+
+  position: fixed; /* Positions relative to the viewport */
+  top: 40%; /* Moves the top edge of the box to the vertical center */
+  left: 12.5%; /* Moves the left edge of the box to the horizontal center */
+   transform: translate(-50%, -50%);
+}
